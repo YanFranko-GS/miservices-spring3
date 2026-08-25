@@ -96,7 +96,7 @@ Este proyecto implementa un **sistema de gestión académica** basado en microse
 ```
 1.  Config Server arranca → expone configuraciones centralizadas en puerto 8888
 2.  Eureka Server arranca → obtiene su config del Config Server → levanta registro en 8761
-3.  Gateway arranca → obtiene su config del Config Server → se registra en Eureka → escucha en 8080
+3.  Gateway arranca → obtiene su config del Config Server → no se registra en Eureka → escucha en 8080
 4.  Student Service arranca → obtiene su config → se registra en Eureka → escucha en 8090
 5.  Course Service arranca → obtiene su config → se registra en Eureka → escucha en 9090
 6.  Cliente hace request al Gateway (8080) → Gateway enruta al servicio correcto
